@@ -1,0 +1,1 @@
+{"providers": [{"type": "bitmap", "file": "sunshine:font/logo.png", "height": 32, "ascent": 7, "chars": ["\ue000"]}, {"type": "bitmap", "file": "sunshine:font/logo.png", "height": 12, "ascent": 9, "chars": ["\ue001"]}]}

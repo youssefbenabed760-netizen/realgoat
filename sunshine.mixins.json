@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "sunshine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CapeMixin",
+    "BackgroundMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
